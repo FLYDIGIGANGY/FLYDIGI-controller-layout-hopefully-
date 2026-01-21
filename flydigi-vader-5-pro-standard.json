@@ -1,0 +1,36 @@
+{
+  "name": "Flydigi Vader 5 Pro (Standard)",
+  "background": "#1e1e1e",
+  "buttons": [
+    { "label": "A", "index": 0, "x": 740, "y": 300 },
+    { "label": "B", "index": 1, "x": 780, "y": 260 },
+    { "label": "X", "index": 2, "x": 700, "y": 260 },
+    { "label": "Y", "index": 3, "x": 740, "y": 220 },
+
+    { "label": "LB", "index": 4, "x": 200, "y": 120 },
+    { "label": "RB", "index": 5, "x": 800, "y": 120 },
+
+    { "label": "LT", "index": 6, "x": 200, "y": 80, "type": "axis" },
+    { "label": "RT", "index": 7, "x": 800, "y": 80, "type": "axis" },
+
+    { "label": "Select", "index": 8, "x": 430, "y": 260 },
+    { "label": "Start", "index": 9, "x": 570, "y": 260 },
+
+    { "label": "L3", "index": 10, "x": 300, "y": 360 },
+    { "label": "R3", "index": 11, "x": 600, "y": 360 }
+  ],
+
+  "axes": [
+    { "label": "Left Stick", "x": 300, "y": 360, "axes": [0, 1] },
+    { "label": "Right Stick", "x": 600, "y": 360, "axes": [2, 3] }
+  ],
+
+  "dpad": {
+    "up": 12,
+    "down": 13,
+    "left": 14,
+    "right": 15,
+    "x": 300,
+    "y": 260
+  }
+}
